@@ -87,7 +87,7 @@ BODY:
 | func_name | string | "get_endpoints" | Y/N       |
 
 
-**Post Datas:** 
+**Post Data:** 
 
 ```
 {
