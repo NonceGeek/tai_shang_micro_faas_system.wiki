@@ -57,25 +57,15 @@
 
 返回值：
 ```json
-[
-  {
-    "description": "  This is an code-on-chain example:\n    Shows how to get the current block height on dif chain.\n",
-    "id": 1,
-    "inserted_at": "2022-03-16T12:26:47",
-    "name": "BestBlockHeightGetter",
-    "tx_id": "-6TxJsLSeoXfEhKfGzG5-n65QpAbuiwp4fO_7-2A-vA",
-    "updated_at": "2022-03-16T12:26:47"
-  },
-  {
-    "description": "  Provide Endopoints of multi-chain by func\n",
-    "id": 2,
-    "inserted_at": "2022-03-16T12:26:48",
-    "name": "EndpointProvider",
-    "tx_id": "ghBIjdbs2HpGM0Huy3IV0Ynm9OOWxDLkcW6q0X7atqs",
-    "updated_at": "2022-03-16T12:26:48"
-  },
-  ...
-]
+
+{
+  "description": "  This is an code-on-chain example:\n    Shows how to get the current block height on dif chain.\n",
+  "id": 1,
+  "inserted_at": "2022-03-16T12:26:47",
+  "name": "BestBlockHeightGetter",
+  "tx_id": "-6TxJsLSeoXfEhKfGzG5-n65QpAbuiwp4fO_7-2A-vA",
+  "updated_at": "2022-03-16T12:26:47"
+}
 ```
 
 /api/v1/run?name=EndpointProvider&func_name=get_endpoints
@@ -113,23 +103,12 @@ BODY:
 
 返回值：
 ```json
-[
-  {
-    "description": "  This is an code-on-chain example:\n    Shows how to get the current block height on dif chain.\n",
-    "id": 1,
-    "inserted_at": "2022-03-16T12:26:47",
-    "name": "BestBlockHeightGetter",
-    "tx_id": "-6TxJsLSeoXfEhKfGzG5-n65QpAbuiwp4fO_7-2A-vA",
-    "updated_at": "2022-03-16T12:26:47"
-  },
-  {
-    "description": "  Provide Endopoints of multi-chain by func\n",
-    "id": 2,
-    "inserted_at": "2022-03-16T12:26:48",
-    "name": "EndpointProvider",
-    "tx_id": "ghBIjdbs2HpGM0Huy3IV0Ynm9OOWxDLkcW6q0X7atqs",
-    "updated_at": "2022-03-16T12:26:48"
-  },
-  ...
-]
+{
+    "result": {
+        "arweave": "https://arweave.net",
+        "ethereum": "https://mainnet.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456161",
+        "moonbeam": "https://rpc.api.moonbeam.network",
+        "polygon": "https://polygon-rpc.com"
+    }
+}
 ```
