@@ -73,6 +73,16 @@ BODY:
 ### /api/v1/run
 向指定code的function提供参数并运行函数。
 
+An Example:
+
+```bash
+curl --location --request POST 'https://faas.noncegeek.com/api/v1/run?name=EndpointProvider&func_name=get_endpoints' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "params": []
+}'
+```
+
 | 标题         | 描述                                   |
 | ------------ | -------------------------------------- |
 | 接口路径     | /api/v1/get_code |
