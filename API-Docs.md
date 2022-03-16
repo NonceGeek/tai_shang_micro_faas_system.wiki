@@ -57,14 +57,8 @@
 
 返回值：
 ```json
-
 {
-  "description": "  This is an code-on-chain example:\n    Shows how to get the current block height on dif chain.\n",
-  "id": 1,
-  "inserted_at": "2022-03-16T12:26:47",
-  "name": "BestBlockHeightGetter",
-  "tx_id": "-6TxJsLSeoXfEhKfGzG5-n65QpAbuiwp4fO_7-2A-vA",
-  "updated_at": "2022-03-16T12:26:47"
+"code": "defmodule CodesOnChain.EndpointProvider do\n  @moduledoc \"\"\"\n    Provide Endopoints of multi-chain by func\n  \"\"\"\n\n  @endpoints %{\n    \"ethereum\" => \"https://mainnet.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456161\",\n    \"polygon\" => \"https://polygon-rpc.com\",\n    \"moonbeam\" => \"https://rpc.api.moonbeam.network\",\n    \"arweave\" => \"https://arweave.net\"\n  }\n\n  def get_module_doc, do: @moduledoc\n\n  @spec get_endpoints() :: map()\n  def get_endpoints(), do: @endpoints\n\nend\n"
 }
 ```
 
