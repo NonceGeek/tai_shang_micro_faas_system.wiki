@@ -48,7 +48,7 @@
 | Method       | POST                                   |
 | Content-Type | application/json                       |
 
-**Post Params：**
+**Query Params：**
 
 | Key       | Type   | Value                            | Required |
 | --------- | ------ | -------------------------------- | -------- |
@@ -78,8 +78,16 @@
 ]
 ```
 
-### /api/v1/get_code
-根据name或者tx_id获取对应的code。
+/api/v1/run?name=EndpointProvider&func_name=get_endpoints
+
+BODY:
+```
+{
+    "params": [params_list]
+}
+```
+### /api/v1/run
+向指定code的function提供参数并运行函数。
 
 | 标题         | 描述                                   |
 | ------------ | -------------------------------------- |
@@ -87,12 +95,20 @@
 | Method       | POST                                   |
 | Content-Type | application/json                       |
 
-**Post Params：**
+**Query Params：**
 
 | Key       | Type   | Value                            | Required |
 | --------- | ------ | -------------------------------- | -------- |
 | name | string | "EndpointProvider" | Y/N        |
-| tx_id | string | "ghBIjdbs2HpGM0Huy3IV0Ynm9OOWxDLkcW6q0X7atqs" | Y/N       |
+| func_name | string | "get_endpoints" | Y/N       |
+
+
+**Post Datas: **
+```
+{
+    "params": [params_list]
+}
+```
 
 返回值：
 ```json
