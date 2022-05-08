@@ -85,7 +85,7 @@ curl --location --request POST 'https://faas.noncegeek.com/api/v1/run?name=Endpo
 
 | 标题         | 描述                                   |
 | ------------ | -------------------------------------- |
-| 接口路径     | /api/v1/get_code |
+| 接口路径     | /api/v1/run |
 | Method       | POST                                   |
 | Content-Type | application/json                       |
 
